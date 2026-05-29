@@ -1,0 +1,26 @@
+It includes:
+- Message
+- Risk Level
+- Risk Percentage
+
+---
+
+## 🎯 Future Improvements
+
+- Machine Learning (AI-based detection)
+- Email file (.eml) parsing
+- Web version using Flask
+- Real-time phishing API integration
+- Dashboard analytics
+
+---
+
+## ⚠️ Disclaimer
+
+This tool is for educational purposes only and should not be used as a replacement for professional cybersecurity systems.
+
+---
+
+## 👨‍💻 Author
+
+Built as a Cybersecurity beginner project using Python GUI.
